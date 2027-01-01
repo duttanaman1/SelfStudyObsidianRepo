@@ -1,0 +1,89 @@
+{
+  "cascadeColors": true,
+  "colorBackground": true,
+  "palette": [
+    {
+      "id": "gzvOkVHS1a9EGWRDKA6zF",
+      "name": "Red",
+      "value": "#f50000"
+    },
+    {
+      "id": "8CWf6mAnHfxR7ZUGd0tT_",
+      "name": "Sky",
+      "value": "#00affa"
+    },
+    {
+      "id": "lOVL0ZDGoUqB0RSEjyWc5",
+      "name": "Green",
+      "value": "#18cc00"
+    },
+    {
+      "id": "kBFhqJ2Ittkl0p7uQ2vml",
+      "name": "Interviews",
+      "value": "#fb00ff"
+    },
+    {
+      "id": "imCcc0BeNXXmtYnzGGXzY",
+      "name": "Yellow",
+      "value": "#f1f500"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "Interview Narratives",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    },
+    {
+      "path": "Java/Q&A.md",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    },
+    {
+      "path": "Resume/Questionnaires.md",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    },
+    {
+      "path": "Java/Interview Questions Java.md",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    },
+    {
+      "path": "SpringBoot/Interview Questions Springboot.md",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    },
+    {
+      "path": "SystemDesign/Question Problems/HLD/Ad click Aggegator.md",
+      "color": "lOVL0ZDGoUqB0RSEjyWc5"
+    },
+    {
+      "path": "SystemDesign/Question Problems/HLD/Dropbox.md",
+      "color": "lOVL0ZDGoUqB0RSEjyWc5"
+    },
+    {
+      "path": "SystemDesign/Question Problems/HLD/FB News Feed.md",
+      "color": "lOVL0ZDGoUqB0RSEjyWc5"
+    },
+    {
+      "path": "SystemDesign/Question Problems/HLD/Local Delivery Service.md",
+      "color": "lOVL0ZDGoUqB0RSEjyWc5"
+    },
+    {
+      "path": "SystemDesign/Question Problems/HLD/URL shortener like Bit.ly.md",
+      "color": "lOVL0ZDGoUqB0RSEjyWc5"
+    },
+    {
+      "path": "SystemDesign/Interview Questions.canvas",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    },
+    {
+      "path": "Questions and Answers/JPA and Hibernate.md",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    },
+    {
+      "path": "Questions and Answers",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    },
+    {
+      "path": "Behavioral & Leadership/Behavioral Answer Bank.md",
+      "color": "kBFhqJ2Ittkl0p7uQ2vml"
+    }
+  ]
+}

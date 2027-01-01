@@ -1,3 +1,17 @@
 [
-  "obsidian-excalidraw-plugin"
+  "obsidian-excalidraw-plugin",
+  "virtual-linker",
+  "code-styler",
+  "periodic-notes",
+  "obsidian-mindmap-nextgen",
+  "recent-files-obsidian",
+  "obsidian-style-settings",
+  "settings-search",
+  "tag-wrangler",
+  "omnisearch",
+  "obsidian-linter",
+  "cmdr",
+  "calendar",
+  "obsidian-file-color",
+  "file-explorer-note-count"
 ]

@@ -1,5 +1,5 @@
 
-[[Spring Boot]]
+[[SpringBoot/Spring Boot]]
 # [Jackson Annotation Examples](https://www.baeldung.com/jackson-annotations?__s=nva5ts3qjsrkfncrkpe9)
 
 # [Jackson Date](https://www.baeldung.com/jackson-serialize-dates?__s=nva5ts3qjsrkfncrkpe9)

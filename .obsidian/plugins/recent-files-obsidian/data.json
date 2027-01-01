@@ -1,0 +1,208 @@
+{
+  "recentFiles": [
+    {
+      "basename": "High ThroughPut Systems",
+      "path": "SystemDesign/Application Architecture/Application Types/High ThroughPut Systems.md"
+    },
+    {
+      "basename": "Java 8-21 features",
+      "path": "Questions and Answers/Java 8-21 features.md"
+    },
+    {
+      "basename": "Q&A",
+      "path": "Java/Q&A.md"
+    },
+    {
+      "basename": "Interview Questions Java",
+      "path": "Java/Interview Questions Java.md"
+    },
+    {
+      "basename": "Spring Boot",
+      "path": "Questions and Answers/Spring Boot.md"
+    },
+    {
+      "basename": "Ad click Aggegator",
+      "path": "SystemDesign/Question Problems/HLD/Ad click Aggegator.md"
+    },
+    {
+      "basename": "JVM Memory and GC",
+      "path": "Questions and Answers/JVM Memory and GC.md"
+    },
+    {
+      "basename": "JPA and Hibernate",
+      "path": "Questions and Answers/JPA and Hibernate.md"
+    },
+    {
+      "basename": "SDP",
+      "path": "Resume/SDP.md"
+    },
+    {
+      "basename": "SDP.excalidraw",
+      "path": "Resume/SDP.excalidraw.md"
+    },
+    {
+      "basename": "Behavioral Q&A",
+      "path": "Interview Narratives/Behavioral Q&A.md"
+    },
+    {
+      "basename": "Questionnaires",
+      "path": "Resume/Questionnaires.md"
+    },
+    {
+      "basename": "Untitled",
+      "path": "Untitled.base"
+    },
+    {
+      "basename": "1 Interview Questions",
+      "path": "Questions and Answers/1 Interview Questions.md"
+    },
+    {
+      "basename": "Common Follow-up Questions",
+      "path": "Interview Narratives/Common Follow-up Questions.md"
+    },
+    {
+      "basename": "FB News Feed",
+      "path": "SystemDesign/Question Problems/HLD/FB News Feed.md"
+    },
+    {
+      "basename": "Javascript Interview Questions",
+      "path": "Frontend/Javascript Interview Questions.md"
+    },
+    {
+      "basename": "Rendering lifecycle",
+      "path": "Frontend/Rendering lifecycle.md"
+    },
+    {
+      "basename": "React",
+      "path": "Frontend/React.md"
+    },
+    {
+      "basename": "High Scale Distributed System",
+      "path": "SystemDesign/Application Architecture/High Scale Distributed System.md"
+    },
+    {
+      "basename": "Sharding Strategies",
+      "path": "SystemDesign/System-Foundations/Sharding Strategies.md"
+    },
+    {
+      "basename": "Behavioral Answer Bank",
+      "path": "Behavioral & Leadership/Behavioral Answer Bank.md"
+    },
+    {
+      "basename": "Bean Lifecycle",
+      "path": "SpringBoot/Core Internals/Bean Lifecycle.md"
+    },
+    {
+      "basename": "Interview Questions Springboot",
+      "path": "SpringBoot/Interview Questions Springboot.md"
+    },
+    {
+      "basename": "Bytecode & JIT Compilation",
+      "path": "Java/JVM & Performance/Bytecode & JIT Compilation.md"
+    },
+    {
+      "basename": "Memory Barriers",
+      "path": "Java/Concurrency/Memory Barriers.md"
+    },
+    {
+      "basename": "MultiThreading",
+      "path": "Java/MultiThreading.md"
+    },
+    {
+      "basename": "Functional Interfaces & Lambda Internals",
+      "path": "Java/Language & Core/Functional Interfaces & Lambda Internals.md"
+    },
+    {
+      "basename": "Escape Analysis",
+      "path": "Java/JVM & Performance/Escape Analysis.md"
+    },
+    {
+      "basename": "Class Loading Mechanism",
+      "path": "Java/JVM & Performance/Class Loading Mechanism.md"
+    },
+    {
+      "basename": "JVM Execution Model.excalidraw",
+      "path": "Java/JVM & Performance/JVM Execution Model.excalidraw.md"
+    },
+    {
+      "basename": "CompletableFuture Execution Model",
+      "path": "Java/Concurrency/CompletableFuture Execution Model.md"
+    },
+    {
+      "basename": "CompletableFutures",
+      "path": "Java/Concurrency/CompletableFutures.md"
+    },
+    {
+      "basename": "Exception Handling",
+      "path": "SpringBoot/Web Internals/Exception Handling.md"
+    },
+    {
+      "basename": "Pasted Image 20260502131001_059",
+      "path": "Resources/Pasted Image 20260502131001_059.png"
+    },
+    {
+      "basename": "Executor Framework",
+      "path": "Java/Concurrency/Executor Framework.md"
+    },
+    {
+      "basename": "Java Concurrency.excalidraw",
+      "path": "Java/Concurrency/Java Concurrency.excalidraw.md"
+    },
+    {
+      "basename": "Object Lifecycle & Garbage Collection.excalidraw",
+      "path": "Java/Collections & Memory/Object Lifecycle & Garbage Collection.excalidraw.md"
+    },
+    {
+      "basename": "Stream API Internals",
+      "path": "Java/Language & Core/Stream API Internals.md"
+    },
+    {
+      "basename": "Reflection API",
+      "path": "Java/Language & Core/Reflection API.md"
+    },
+    {
+      "basename": "Records & Sealed Classes",
+      "path": "Java/Language & Core/Records & Sealed Classes.md"
+    },
+    {
+      "basename": "Optional – Proper Usage & Pitfalls",
+      "path": "Java/Language & Core/Optional – Proper Usage & Pitfalls.md"
+    },
+    {
+      "basename": "Generics",
+      "path": "Java/Language & Core/Generics.md"
+    },
+    {
+      "basename": "Annotations & Meta-Annotations",
+      "path": "Java/Language & Core/Annotations & Meta-Annotations.md"
+    },
+    {
+      "basename": "Object Lifecycle & Garbage Collection",
+      "path": "Java/Collections & Memory/Object Lifecycle & Garbage Collection.md"
+    },
+    {
+      "basename": "ThreadPool Tuning",
+      "path": "Java/Concurrency/ThreadPool Tuning.md"
+    },
+    {
+      "basename": "Lock vs Atomics",
+      "path": "Java/Concurrency/Lock vs Atomics.md"
+    },
+    {
+      "basename": "Java Concurrency Internals",
+      "path": "Java/Concurrency/Java Concurrency Internals.md"
+    },
+    {
+      "basename": "AQS",
+      "path": "Java/Concurrency/AQS.md"
+    },
+    {
+      "basename": "LinkedHashMap vs TreeMap",
+      "path": "Java/Collections & Memory/LinkedHashMap vs TreeMap.md"
+    }
+  ],
+  "omittedPaths": [],
+  "omittedTags": [],
+  "updateOn": "file-open",
+  "omitBookmarks": false
+}

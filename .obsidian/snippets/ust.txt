@@ -1,0 +1,82 @@
+design request intake -
+
+Request Queue
+
+Custom forms
+
+Routing rules
+
+Approval workflow
+
+Auto-project creation using Fusion
+This ensures structured intake and automatic execution
+
+-----------------------------------------------------------------
+Fusion -> bundles -> a group of items tied or wrapped together, a basic unit of data taht is transferred between modules for a scenario purpose.
+
+scenario -> workflow made of modules that process, transform and transfer data between applications.
+---------------------------------------------------------------------------------------
+router -> splits flow in to multiple branches
+filters -> controls whether a bundle passes.
+-------------------------------------------------------------------------------------------
+Iterator -> splits array into single bundles
+Aggregator-> combines multiple bundles into 1
+--------------------------------------------------------------------------------------
+instant triggers -> runs immediately using web hook(allowing external applications to immediately start a scenario when specific event occurs.)
+
+schedules -> runs at intervals.
+--------------------------------------------------------------------------------------------
+error handling -> 
+
+Error routes
+
+Retry logic
+
+Logging
+
+Notifications
+This ensures failures don’t stop entire workflows.
+-------------------------------------------------------------------------------------------------
+
+debugging approach->
+
+Execution history
+
+Module logs
+
+Input/output data
+
+API response
+Then isolate the failing module.
+-----------------------------------------------------------------------------------------
+
+scenarios -> 
+
+1. create project automatically from request
+
+-> trigger: watch issue, condition: issue type, Action -> create proj-> map fields-> assign template-> notify team
+
+2. Avoid duplicate records
+
+-> Use search before create, uniqueIDS, Data store.
+
+3. Performance optimization
+
+-> batch processing (technique for automating and processing multiple data records as a single group)(its a trigger or search module to pull a list of items/ array of bundles and them employing them in aggregator module.)
+
+for eg: I need to export all 500 tasks marked complete in WF to an external SQL database but doing 500 tasks one by one is really time taking and slow and might hit API limits. 
+
+1st trigger search records- WF, set find tasks where status = CMP(completed), then set maximum number of bundles to collect them in 1 go, then use aggregator to connect this after search and configure it. then action bulk creation or insertion of database using output from the aggregator.
+
+-> reduce API calls
+-> Use aggregators
+
+---------------------------------------------------------------------------------------------------------
+
+API Integration 
+
+-> Rest API (GET{fetch}, POST{create}, PUT{update}, DELETE{remove})
+
+CUSTom API in fusion
+
+-> Use HTTP module → configure endpoint → headers → authentication → parse response.

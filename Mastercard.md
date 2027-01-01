@@ -1,6 +1,9 @@
+---
+tags:
+  - linker-exclude
+---
 Loyalty Offers
-
-# [[Redis]] Caching
+[[SystemDesign/Kafka]], [[Database/Redis]] Caching
 
 Completable Future
 

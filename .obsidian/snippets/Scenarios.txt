@@ -1,0 +1,62 @@
+Scenarios ->
+
+ Q1: Automating Workfront → Jira tasks
+
+I would start by identifying the trigger in Workfront (e.g., new project request submission).
+
+In Fusion, I’d configure a scenario with the Workfront connector(middle ware plugin between 3rd party tools) as the trigger module.
+
+Then, I’d use the Jira connector to create tasks, mapping fields like project name, description, priority, and assignee.
+
+If field formats differ, I’d apply transformation functions (e.g., text parsing, conditional logic).
+
+I’d add error handling (retry logic, logging) to ensure resilience.
+-----------------------------------------------------------------------------------------------------------
+
+Q2: Workfront approvals → Teams notifications
+
+Trigger: Approval status change in Workfront.
+
+Action: Microsoft Teams connector sends a message to the relevant channel.
+
+I’d include conditional logic so only approved/rejected statuses trigger notifications.
+
+To ensure scalability, I’d use batch processing and avoid unnecessary API calls.
+
+Error handling: fallback email alerts if Teams API fails.
+-----------------------------------------------------------------------------------------------------------------
+
+Q3: Legacy system data mapping
+
+I’d first analyze the legacy data schema and Workfront schema.
+
+In Fusion, I’d use mapping modules to align fields (e.g., “Req_ID” → “Project_ID”).
+
+Transformation functions: date formatting, string manipulation, numeric conversions.
+
+I’d validate data before pushing it into Workfront to avoid corruption.
+---------------------------------------------------------------------------------------------------------------------
+
+Q4: Filtering incomplete records
+
+I’d add a filter module in Fusion before the Workfront connector.
+
+Condition: only process records where required fields (e.g., project name, owner) are not null.
+
+This ensures clean data flow and prevents incomplete records from entering Workfront.
+---------------------------------------------------------------------------------------------------------------
+
+
+Error in report 
+
+-> Firstly, I would identify errors, review the feedback from the department to pinpoint which sections are incorrect and do the comparison testing with original dataset.
+-> when I find it I will check either its data entry issue, formula issue in excel or any formatting issue
+-> then I re-run the calculations or queries to see if the same error produces again or not.
+-> if everythings goes well I will validate the report cross check figures, if not I will fix the formulas, remove the duplicates.
+-> then run a peer review, fix the document note what caused error and communicate with the team back.
+
+-------------------------------------------------------------------------------------------------------------
+Comparing two columns in report, finding duplicates in report, finding duplicates via running fusion scenario, moduules kya kya hai fusion  ka, watch events modules, basically modules and text-based mode wla, calculated fields comparison wle  cheeze padho 
+
+-> 
+
